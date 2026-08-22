@@ -1,0 +1,15 @@
+{
+  "release": "public-prelaunch-v1.0.0",
+  "build": "021",
+  "source": "020.5.6",
+  "commercial_checkout": false,
+  "payments": false,
+  "market_data": "DEMO",
+  "market_news": "ILLUSTRATIVE",
+  "languages": [
+    "en-US",
+    "de-DE",
+    "fr-FR"
+  ],
+  "generated_at": "2026-08-09T11:00:58.936378+00:00"
+}
